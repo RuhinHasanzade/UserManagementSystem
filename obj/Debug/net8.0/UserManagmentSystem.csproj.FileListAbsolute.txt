@@ -1,0 +1,14 @@
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\bin\Debug\net8.0\UserManagmentSystem.exe
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\bin\Debug\net8.0\UserManagmentSystem.deps.json
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\bin\Debug\net8.0\UserManagmentSystem.runtimeconfig.json
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\bin\Debug\net8.0\UserManagmentSystem.dll
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\bin\Debug\net8.0\UserManagmentSystem.pdb
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\obj\Debug\net8.0\UserManagmentSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\obj\Debug\net8.0\UserManagmentSystem.AssemblyInfoInputs.cache
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\obj\Debug\net8.0\UserManagmentSystem.AssemblyInfo.cs
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\obj\Debug\net8.0\UserManagmentSystem.csproj.CoreCompileInputs.cache
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\obj\Debug\net8.0\UserManagmentSystem.dll
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\obj\Debug\net8.0\refint\UserManagmentSystem.dll
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\obj\Debug\net8.0\UserManagmentSystem.pdb
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\obj\Debug\net8.0\UserManagmentSystem.genruntimeconfig.cache
+C:\Users\Ruhin\source\repos\UserManagmentSystem\UserManagmentSystem\obj\Debug\net8.0\ref\UserManagmentSystem.dll
